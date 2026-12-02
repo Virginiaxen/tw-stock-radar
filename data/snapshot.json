@@ -1,29 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T22:41:57.524276+00:00",
+  "generated_at_utc": "2026-12-02T07:01:23.499245+00:00",
   "provider": "FinMind API v4",
   "provider_url": "https://finmind.github.io/",
   "stocks": [
     {
       "id": "2330",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-02",
       "price": {
         "latest": {
-          "date": "2026-11-30",
-          "close": 2280.0,
-          "volume": 67300182.0
+          "date": "2026-12-02",
+          "close": 2310.0,
+          "volume": 29803343.0
         },
         "history": [
-          {
-            "date": "2025-10-20",
-            "close": 1480.0,
-            "volume": 34972122.0
-          },
-          {
-            "date": "2025-10-21",
-            "close": 1480.0,
-            "volume": 37067269.0
-          },
           {
             "date": "2025-10-22",
             "close": 1460.0,
@@ -1363,11 +1353,21 @@
             "date": "2026-11-30",
             "close": 2280.0,
             "volume": 67300182.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 2280.0,
+            "volume": 40249937.0
+          },
+          {
+            "date": "2026-12-02",
+            "close": 2310.0,
+            "volume": 29803343.0
           }
         ],
-        "ma20": 2210.5,
-        "ma60": 2370.75,
-        "rsi14": 49.75
+        "ma20": 2212.25,
+        "ma60": 2366.833,
+        "rsi14": 48.24
       },
       "financials": {
         "eps_records": [
@@ -1452,10 +1452,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-08-01",
-          "revenue": 323165707000.0
-        },
-        {
           "date": "2025-09-01",
           "revenue": 335771691000.0
         },
@@ -1510,35 +1506,32 @@
         {
           "date": "2026-10-01",
           "revenue": 511857399000.0
+        },
+        {
+          "date": "2026-11-01",
+          "revenue": 586890319000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-10",
-        "latest_revenue": 511857399000.0,
-        "prior_year_revenue": 330980920000.0,
-        "yoy_pct": 54.65,
+        "latest_month": "2026-11",
+        "latest_revenue": 586890319000.0,
+        "prior_year_revenue": 367473051000.0,
+        "yoy_pct": 59.71,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-11 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
     {
       "id": "2317",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-01",
       "price": {
         "latest": {
-          "date": "2026-11-30",
-          "close": 227.5,
-          "volume": 73662671.0
+          "date": "2026-12-01",
+          "close": 226.5,
+          "volume": 35458636.0
         },
         "history": [
-          {
-            "date": "2025-10-20",
-            "close": 238.5,
-            "volume": 152953266.0
-          },
           {
             "date": "2025-10-21",
             "close": 239.0,
@@ -2883,11 +2876,16 @@
             "date": "2026-11-30",
             "close": 227.5,
             "volume": 73662671.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 226.5,
+            "volume": 35458636.0
           }
         ],
-        "ma20": 226.975,
-        "ma60": 241.842,
-        "rsi14": 43.33
+        "ma20": 226.025,
+        "ma60": 241.35,
+        "rsi14": 42.65
       },
       "financials": {
         "eps_records": [
@@ -2972,10 +2970,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-08-01",
-          "revenue": 613864601000.0
-        },
-        {
           "date": "2025-09-01",
           "revenue": 606512275000.0
         },
@@ -3030,40 +3024,32 @@
         {
           "date": "2026-10-01",
           "revenue": 1158633235000.0
+        },
+        {
+          "date": "2026-11-01",
+          "revenue": 1305319612000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-10",
-        "latest_revenue": 1158633235000.0,
-        "prior_year_revenue": 837067572000.0,
-        "yoy_pct": 38.42,
+        "latest_month": "2026-11",
+        "latest_revenue": 1305319612000.0,
+        "prior_year_revenue": 895708525000.0,
+        "yoy_pct": 45.73,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-11 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
     {
       "id": "2454",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-02",
       "price": {
         "latest": {
-          "date": "2026-11-30",
-          "close": 3995.0,
-          "volume": 14201040.0
+          "date": "2026-12-02",
+          "close": 3925.0,
+          "volume": 13351946.0
         },
         "history": [
-          {
-            "date": "2025-10-20",
-            "close": 1340.0,
-            "volume": 3725225.0
-          },
-          {
-            "date": "2025-10-21",
-            "close": 1340.0,
-            "volume": 4220554.0
-          },
           {
             "date": "2025-10-22",
             "close": 1330.0,
@@ -4403,11 +4389,21 @@
             "date": "2026-11-30",
             "close": 3995.0,
             "volume": 14201040.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 4160.0,
+            "volume": 12753473.0
+          },
+          {
+            "date": "2026-12-02",
+            "close": 3925.0,
+            "volume": 13351946.0
           }
         ],
-        "ma20": 3758.0,
-        "ma60": 4288.917,
-        "rsi14": 52.63
+        "ma20": 3792.75,
+        "ma60": 4280.5,
+        "rsi14": 51.16
       },
       "financials": {
         "eps_records": [
@@ -4492,10 +4488,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-08-01",
-          "revenue": 43220164000.0
-        },
-        {
           "date": "2025-09-01",
           "revenue": 44546643000.0
         },
@@ -4550,40 +4542,32 @@
         {
           "date": "2026-10-01",
           "revenue": 55399497000.0
+        },
+        {
+          "date": "2026-11-01",
+          "revenue": 55025656000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-10",
-        "latest_revenue": 55399497000.0,
-        "prior_year_revenue": 54330057000.0,
-        "yoy_pct": 1.97,
+        "latest_month": "2026-11",
+        "latest_revenue": 55025656000.0,
+        "prior_year_revenue": 52026251000.0,
+        "yoy_pct": 5.77,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-11 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
     {
       "id": "2308",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-02",
       "price": {
         "latest": {
-          "date": "2026-11-30",
-          "close": 1165.0,
-          "volume": 23431432.0
+          "date": "2026-12-02",
+          "close": 1125.0,
+          "volume": 15589093.0
         },
         "history": [
-          {
-            "date": "2025-10-20",
-            "close": 1015.0,
-            "volume": 12374832.0
-          },
-          {
-            "date": "2025-10-21",
-            "close": 1020.0,
-            "volume": 7996535.0
-          },
           {
             "date": "2025-10-22",
             "close": 1020.0,
@@ -5923,11 +5907,21 @@
             "date": "2026-11-30",
             "close": 1165.0,
             "volume": 23431432.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 1165.0,
+            "volume": 18393562.0
+          },
+          {
+            "date": "2026-12-02",
+            "close": 1125.0,
+            "volume": 15589093.0
           }
         ],
-        "ma20": 1128.0,
-        "ma60": 1540.0,
-        "rsi14": 42.67
+        "ma20": 1118.0,
+        "ma60": 1518.25,
+        "rsi14": 41.96
       },
       "financials": {
         "eps_records": [
@@ -6012,10 +6006,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-08-01",
-          "revenue": 45397038000.0
-        },
-        {
           "date": "2025-09-01",
           "revenue": 47859758000.0
         },
@@ -6070,40 +6060,32 @@
         {
           "date": "2026-10-01",
           "revenue": 65399563000.0
+        },
+        {
+          "date": "2026-11-01",
+          "revenue": 74666163000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-10",
-        "latest_revenue": 65399563000.0,
-        "prior_year_revenue": 57060781000.0,
-        "yoy_pct": 14.61,
+        "latest_month": "2026-11",
+        "latest_revenue": 74666163000.0,
+        "prior_year_revenue": 57383550000.0,
+        "yoy_pct": 30.12,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-11 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
     {
       "id": "2882",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-02",
       "price": {
         "latest": {
-          "date": "2026-11-30",
-          "close": 104.5,
-          "volume": 84261383.0
+          "date": "2026-12-02",
+          "close": 102.0,
+          "volume": 72810237.0
         },
         "history": [
-          {
-            "date": "2025-10-20",
-            "close": 65.3,
-            "volume": 8399132.0
-          },
-          {
-            "date": "2025-10-21",
-            "close": 65.7,
-            "volume": 18493636.0
-          },
           {
             "date": "2025-10-22",
             "close": 65.7,
@@ -7443,11 +7425,21 @@
             "date": "2026-11-30",
             "close": 104.5,
             "volume": 84261383.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 104.0,
+            "volume": 74190320.0
+          },
+          {
+            "date": "2026-12-02",
+            "close": 102.0,
+            "volume": 72810237.0
           }
         ],
-        "ma20": 107.245,
-        "ma60": 110.807,
-        "rsi14": 44.55
+        "ma20": 106.345,
+        "ma60": 110.573,
+        "rsi14": 39.8
       },
       "financials": {
         "eps_records": [
@@ -7532,10 +7524,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-08-01",
-          "revenue": 36892402000.0
-        },
-        {
           "date": "2025-09-01",
           "revenue": 46429024000.0
         },
@@ -7590,40 +7578,32 @@
         {
           "date": "2026-10-01",
           "revenue": 20405136000.0
+        },
+        {
+          "date": "2026-11-01",
+          "revenue": 22930456000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-10",
-        "latest_revenue": 20405136000.0,
-        "prior_year_revenue": 34686259000.0,
-        "yoy_pct": -41.17,
+        "latest_month": "2026-11",
+        "latest_revenue": 22930456000.0,
+        "prior_year_revenue": 42272426000.0,
+        "yoy_pct": -45.76,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-11 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
     {
       "id": "2891",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-02",
       "price": {
         "latest": {
-          "date": "2026-11-30",
-          "close": 68.8,
-          "volume": 104072214.0
+          "date": "2026-12-02",
+          "close": 66.5,
+          "volume": 61682516.0
         },
         "history": [
-          {
-            "date": "2025-10-20",
-            "close": 42.4,
-            "volume": 13216292.0
-          },
-          {
-            "date": "2025-10-21",
-            "close": 42.3,
-            "volume": 20641856.0
-          },
           {
             "date": "2025-10-22",
             "close": 42.05,
@@ -8963,11 +8943,21 @@
             "date": "2026-11-30",
             "close": 68.8,
             "volume": 104072214.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 67.7,
+            "volume": 75737985.0
+          },
+          {
+            "date": "2026-12-02",
+            "close": 66.5,
+            "volume": 61682516.0
           }
         ],
-        "ma20": 72.455,
-        "ma60": 70.913,
-        "rsi14": 42.9
+        "ma20": 71.795,
+        "ma60": 70.932,
+        "rsi14": 37.32
       },
       "financials": {
         "eps_records": [
@@ -9052,10 +9042,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-08-01",
-          "revenue": 10546858000.0
-        },
-        {
           "date": "2025-09-01",
           "revenue": 25028996000.0
         },
@@ -9110,40 +9096,32 @@
         {
           "date": "2026-10-01",
           "revenue": 21331939000.0
+        },
+        {
+          "date": "2026-11-01",
+          "revenue": 17632633000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-10",
-        "latest_revenue": 21331939000.0,
-        "prior_year_revenue": 28972659000.0,
-        "yoy_pct": -26.37,
+        "latest_month": "2026-11",
+        "latest_revenue": 17632633000.0,
+        "prior_year_revenue": 24208396000.0,
+        "yoy_pct": -27.16,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-11 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
     {
       "id": "2603",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-02",
       "price": {
         "latest": {
-          "date": "2026-11-30",
-          "close": 254.5,
-          "volume": 39518097.0
+          "date": "2026-12-02",
+          "close": 256.0,
+          "volume": 35760886.0
         },
         "history": [
-          {
-            "date": "2025-10-20",
-            "close": 184.5,
-            "volume": 12158466.0
-          },
-          {
-            "date": "2025-10-21",
-            "close": 182.0,
-            "volume": 12295394.0
-          },
           {
             "date": "2025-10-22",
             "close": 182.5,
@@ -10483,11 +10461,21 @@
             "date": "2026-11-30",
             "close": 254.5,
             "volume": 39518097.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 254.0,
+            "volume": 33828552.0
+          },
+          {
+            "date": "2026-12-02",
+            "close": 256.0,
+            "volume": 35760886.0
           }
         ],
-        "ma20": 253.0,
-        "ma60": 248.267,
-        "rsi14": 49.38
+        "ma20": 251.775,
+        "ma60": 248.892,
+        "rsi14": 52.98
       },
       "financials": {
         "eps_records": [
@@ -10572,10 +10560,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-08-01",
-          "revenue": 33605171000.0
-        },
-        {
           "date": "2025-09-01",
           "revenue": 32956841000.0
         },
@@ -10630,40 +10614,32 @@
         {
           "date": "2026-10-01",
           "revenue": 49711309000.0
+        },
+        {
+          "date": "2026-11-01",
+          "revenue": 53603471000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-10",
-        "latest_revenue": 49711309000.0,
-        "prior_year_revenue": 30120944000.0,
-        "yoy_pct": 65.04,
+        "latest_month": "2026-11",
+        "latest_revenue": 53603471000.0,
+        "prior_year_revenue": 27330016000.0,
+        "yoy_pct": 96.13,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-11 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
     {
       "id": "0050",
-      "updated_at": "2026-11-30",
+      "updated_at": "2026-12-02",
       "price": {
         "latest": {
-          "date": "2026-11-30",
-          "close": 96.9,
-          "volume": 182808808.0
+          "date": "2026-12-02",
+          "close": 97.3,
+          "volume": 132226602.0
         },
         "history": [
-          {
-            "date": "2025-10-20",
-            "close": 63.1,
-            "volume": 105854638.0
-          },
-          {
-            "date": "2025-10-21",
-            "close": 63.2,
-            "volume": 128793394.0
-          },
           {
             "date": "2025-10-22",
             "close": 62.7,
@@ -12003,11 +11979,21 @@
             "date": "2026-11-30",
             "close": 96.9,
             "volume": 182808808.0
+          },
+          {
+            "date": "2026-12-01",
+            "close": 97.9,
+            "volume": 158046454.0
+          },
+          {
+            "date": "2026-12-02",
+            "close": 97.3,
+            "volume": 132226602.0
           }
         ],
-        "ma20": 95.412,
-        "ma60": 105.037,
-        "rsi14": 47.18
+        "ma20": 95.15,
+        "ma60": 104.703,
+        "rsi14": 45.99
       },
       "financials": {
         "eps_records": [],

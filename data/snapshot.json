@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-31T17:18:51.821878+00:00",
+  "generated_at_utc": "2027-01-01T17:34:21.497978+00:00",
   "provider": "FinMind API v4",
   "provider_url": "https://finmind.github.io/",
   "stocks": [
@@ -1452,10 +1452,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-09-01",
-          "revenue": 335771691000.0
-        },
-        {
           "date": "2025-10-01",
           "revenue": 330980920000.0
         },
@@ -1510,17 +1506,19 @@
         {
           "date": "2026-11-01",
           "revenue": 586890319000.0
+        },
+        {
+          "date": "2026-12-01",
+          "revenue": 561906541000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-11",
-        "latest_revenue": 586890319000.0,
-        "prior_year_revenue": 367473051000.0,
-        "yoy_pct": 59.71,
+        "latest_month": "2026-12",
+        "latest_revenue": 561906541000.0,
+        "prior_year_revenue": 343613802000.0,
+        "yoy_pct": 63.53,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-12 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
@@ -2972,10 +2970,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-09-01",
-          "revenue": 606512275000.0
-        },
-        {
           "date": "2025-10-01",
           "revenue": 837067572000.0
         },
@@ -3030,17 +3024,19 @@
         {
           "date": "2026-11-01",
           "revenue": 1305319612000.0
+        },
+        {
+          "date": "2026-12-01",
+          "revenue": 1260797140000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-11",
-        "latest_revenue": 1305319612000.0,
-        "prior_year_revenue": 895708525000.0,
-        "yoy_pct": 45.73,
+        "latest_month": "2026-12",
+        "latest_revenue": 1260797140000.0,
+        "prior_year_revenue": 844275843000.0,
+        "yoy_pct": 49.33,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-12 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
@@ -4492,10 +4488,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-09-01",
-          "revenue": 44546643000.0
-        },
-        {
           "date": "2025-10-01",
           "revenue": 54330057000.0
         },
@@ -4550,17 +4542,19 @@
         {
           "date": "2026-11-01",
           "revenue": 55025656000.0
+        },
+        {
+          "date": "2026-12-01",
+          "revenue": 71505078000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-11",
-        "latest_revenue": 55025656000.0,
-        "prior_year_revenue": 52026251000.0,
-        "yoy_pct": 5.77,
+        "latest_month": "2026-12",
+        "latest_revenue": 71505078000.0,
+        "prior_year_revenue": 46895680000.0,
+        "yoy_pct": 52.48,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-12 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
@@ -6012,10 +6006,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-09-01",
-          "revenue": 47859758000.0
-        },
-        {
           "date": "2025-10-01",
           "revenue": 57060781000.0
         },
@@ -6070,17 +6060,19 @@
         {
           "date": "2026-11-01",
           "revenue": 74666163000.0
+        },
+        {
+          "date": "2026-12-01",
+          "revenue": 71958955000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-11",
-        "latest_revenue": 74666163000.0,
-        "prior_year_revenue": 57383550000.0,
-        "yoy_pct": 30.12,
+        "latest_month": "2026-12",
+        "latest_revenue": 71958955000.0,
+        "prior_year_revenue": 50543404000.0,
+        "yoy_pct": 42.37,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-12 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
@@ -7532,10 +7524,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-09-01",
-          "revenue": 46429024000.0
-        },
-        {
           "date": "2025-10-01",
           "revenue": 34686259000.0
         },
@@ -7590,17 +7578,19 @@
         {
           "date": "2026-11-01",
           "revenue": 22930456000.0
+        },
+        {
+          "date": "2026-12-01",
+          "revenue": 15341745000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-11",
-        "latest_revenue": 22930456000.0,
-        "prior_year_revenue": 42272426000.0,
-        "yoy_pct": -45.76,
+        "latest_month": "2026-12",
+        "latest_revenue": 15341745000.0,
+        "prior_year_revenue": 32142794000.0,
+        "yoy_pct": -52.27,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-12 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
@@ -9052,10 +9042,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-09-01",
-          "revenue": 25028996000.0
-        },
-        {
           "date": "2025-10-01",
           "revenue": 28972659000.0
         },
@@ -9110,17 +9096,19 @@
         {
           "date": "2026-11-01",
           "revenue": 17632633000.0
+        },
+        {
+          "date": "2026-12-01",
+          "revenue": 16380867000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-11",
-        "latest_revenue": 17632633000.0,
-        "prior_year_revenue": 24208396000.0,
-        "yoy_pct": -27.16,
+        "latest_month": "2026-12",
+        "latest_revenue": 16380867000.0,
+        "prior_year_revenue": 23881840000.0,
+        "yoy_pct": -31.41,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-12 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
@@ -10572,10 +10560,6 @@
       },
       "monthly_revenue": [
         {
-          "date": "2025-09-01",
-          "revenue": 32956841000.0
-        },
-        {
           "date": "2025-10-01",
           "revenue": 30120944000.0
         },
@@ -10630,17 +10614,19 @@
         {
           "date": "2026-11-01",
           "revenue": 53603471000.0
+        },
+        {
+          "date": "2026-12-01",
+          "revenue": 50725244000.0
         }
       ],
       "revenue_analysis": {
-        "latest_month": "2026-11",
-        "latest_revenue": 53603471000.0,
-        "prior_year_revenue": 27330016000.0,
-        "yoy_pct": 96.13,
+        "latest_month": "2026-12",
+        "latest_revenue": 50725244000.0,
+        "prior_year_revenue": 27633182000.0,
+        "yoy_pct": 83.57,
         "yoy_status": "已計算",
-        "warnings": [
-          "2026-12 尚未結束或屬未來月份，已排除，請核對 FinMind 日期定義"
-        ]
+        "warnings": []
       },
       "errors": []
     },
